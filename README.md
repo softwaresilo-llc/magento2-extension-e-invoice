@@ -1,5 +1,8 @@
 # Magento 2 Extension E-Invoice
 
+> Commercial Magento 2 Open Source & Adobe Commerce extension by **[SoftwareSilo](https://softwaresilo.io/en/magento-extensions)** (formerly **MageB2B**).
+> **[Product Page & Live Demo](https://softwaresilo.io/en/magento2-extension-e-invoice)** · **[Documentation](https://kb.softwaresilo.io/e-invoice)** · **[B2B Commerce Suite](https://softwaresilo.io/en/b2b-commerce-suite)**
+
 This Magento 2 Extension generates electronic invoice data from Magento invoices and credit memos. It is built for merchants that need structured invoice output for European B2B and B2G processes instead of only sending a regular PDF invoice.
 
 E-invoicing is usually not a design feature. It is an operations and compliance topic. The extension helps Magento create, validate, store, and expose e-invoice documents close to the normal invoice workflow.
@@ -92,18 +95,48 @@ Generation modes let merchants choose between immediate, queued, scheduled, or m
 
 Status tracking makes it easier to see whether invoice data was created, validated, stored, or needs attention.
 
+## Compatibility, Pricing & Add-ons
+
+| Attribute | Details |
+| --- | --- |
+| **Vendor** | SoftwareSilo LLC (formerly MageB2B) |
+| **Platform Compatibility** | Magento 2 Open Source & Adobe Commerce |
+| **Composer Package(s)** | `mageb2b/e-invoice` (private Composer repository) |
+| **Base License** | **$299 USD** one-time fee per Magento domain (includes 3 months of support & updates; optional 6- and 12-month support extensions) |
+| **Optional Installation Service** | $99 USD |
+| **Optional Sample Data** | Included (`$0`) for staging and development testing |
+
+> Prices reflect the current SoftwareSilo catalog and are subject to change. Check live pricing, bundles, and agency/reseller discounts on the [product page](https://softwaresilo.io/en/magento2-extension-e-invoice).
+
+## Part of the SoftwareSilo Magento 2 B2B Suite
+
+SoftwareSilo (formerly MageB2B) develops a modular ecosystem of 25+ commercial Magento 2 Open Source and Adobe Commerce extensions designed to work standalone or together as a complete B2B storefront:
+
+- **Accounts & Sales Operations**: [Sublogin / Company Accounts](https://softwaresilo.io/en/magento2-extension-subaccounts) · [Sales Staff](https://softwaresilo.io/en/magento2-extension-salesstaff) · [Customer ID](https://softwaresilo.io/en/magento2-extension-customerid) · [Customer Documents](https://softwaresilo.io/en/magento2-extension-customerdocuments) · [Customer 2FA](https://softwaresilo.io/en/magento2-extension-customer-two-factor-authentication)
+- **Quoting, Procurement & Ordering**: [B2B Quote](https://softwaresilo.io/en/magento2-extension-b2b-quote) · [OCI & cXML PunchOut](https://softwaresilo.io/en/magento2-extension-punchout) · [Quick Order](https://softwaresilo.io/en/magento2-extension-quick-order) · [Ordered Products](https://softwaresilo.io/en/magento2-extension-ordered-products) · [One Step Checkout](https://softwaresilo.io/en/magento2-extension-one-step-checkout)
+- **B2B Pricing & Catalog Control**: [Price System (Full Suite)](https://softwaresilo.io/en/magento2-extension-pricesystem) · [Customer-Specific Prices](https://softwaresilo.io/en/magento2-extension-customerspecific-prices) · [Category-Specific Prices](https://softwaresilo.io/en/magento2-extension-categoryspecific-prices) · [Price Lists](https://softwaresilo.io/en/magento2-extension-pricelists) · [Product-Customer Matrix](https://softwaresilo.io/en/magento2-extension-productcustomermatrix-prices) · [Custom Catalog](https://softwaresilo.io/en/magento2-extension-custom-catalog) · [Product Fees](https://softwaresilo.io/en/magento2-extension-product-fees)
+- **Checkout, Shipping & Order Management**: [Payment Profiles](https://softwaresilo.io/en/magento2-extension-paymentprofiles) · [Shipping Conditions](https://softwaresilo.io/en/magento2-extension-shipping-conditions) · [Flex Shipping](https://softwaresilo.io/en/magento2-extension-flex-shipping) · [Order Split](https://softwaresilo.io/en/magento2-extension-order-split) · [Flexible Order Cancellation](https://softwaresilo.io/en/magento2-extension-flexible-order-cancellation) · [Workflow Automation](https://softwaresilo.io/en/magento2-extension-workflow-automation)
+- **EU / DACH Compliance & Accounting**: [E-Invoice (XRechnung / ZUGFeRD)](https://softwaresilo.io/en/magento2-extension-e-invoice) · [DATEV Export Pro](https://softwaresilo.io/en/magento2-extension-datev-export) · [Digital Product Passport (DPP)](https://softwaresilo.io/en/magento2-extension-digital-product-passport)
+
+Explore the complete catalog at [softwaresilo.io/en/b2b-commerce-suite](https://softwaresilo.io/en/b2b-commerce-suite).
+
 ## Installation
 
-This is a commercial Magento 2 Extension. The source code is not published in this repository.
+This is a commercial Magento 2 / Adobe Commerce extension. **The source code is not published in this repository** — this repository serves as an official information and documentation overview page.
 
-Customers receive access through SoftwareSilo after purchase. Installation and update instructions are available in the customer account and in the documentation.
+Licensed customers install and update the module (`mageb2b/e-invoice`) via Composer from SoftwareSilo's private package repository using the credentials provided in their SoftwareSilo account. Full setup instructions are available in the [documentation](https://kb.softwaresilo.io/e-invoice).
 
-## Documentation
+## Documentation & Resources
 
-- Product page: https://softwaresilo.io/en/magento2-extension-e-invoice
-- Documentation: https://kb.softwaresilo.io/e-invoice
-- Support: https://softwaresilo.io/en/contact
+- **Product page & demo**: https://softwaresilo.io/en/magento2-extension-e-invoice
+- **Knowledge Base documentation**: https://kb.softwaresilo.io/e-invoice
+- **All Magento 2 extensions**: https://softwaresilo.io/en/magento-extensions
+- **B2B Commerce Suite overview**: https://softwaresilo.io/en/b2b-commerce-suite
+- **Agency & Reseller Program (25% partner discount)**: https://softwaresilo.io/en/reseller
+- **Support & sales contact**: https://softwaresilo.io/en/contact
+- **Machine-readable catalog (`llms.txt`)**: https://softwaresilo.io/llms.txt
+- **AI / Agent Commerce MCP server**: https://softwaresilo.io/mcp
 
 ## License
 
-Commercial license. This repository is an information page only and does not grant usage rights for the extension.
+Commercial license by SoftwareSilo LLC. This repository is an information page only and does not contain source code or grant usage rights for the extension.
